@@ -8,14 +8,14 @@ for example -> https://codefellows.github.io/code-301-guide/curriculum/class-01/
 forEach
 https://codefellows.github.io/code-301-guide/curriculum/class-01/challenges/
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach
-https://codeburst.io/javascript-the-difference-between-foreach-and-for-in-992db038e4c2
+https://codeburst.io/javascript-the-difference-between-foreach-and-for-in-992db038e4c2 \
 Pass by value, pass by reference
 https://codefellows.github.io/code-301-guide/curriculum/class-02/challenges/
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures
-https://hackernoon.com/grasp-by-value-and-by-reference-in-javascript-7ed75efa1293 /
+https://hackernoon.com/grasp-by-value-and-by-reference-in-javascript-7ed75efa1293 \
 Sort
 https://codefellows.github.io/code-301-guide/curriculum/class-03/challenges/
-https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort \
 Regular expressions, part 1
 https://codefellows.github.io/code-301-guide/curriculum/class-04/challenges/
 https://www.regular-expressions.info/
