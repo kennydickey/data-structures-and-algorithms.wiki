@@ -1,12 +1,12 @@
 Code challenges!
 
 In your terminal, change to the folder for today’s code challenge and run npm test to execute the tests in the file. At this point you will see the failed tests scroll through your terminal window with a brief report of the number of failed tests at the bottom. If you do not see this, verify your installation of Jest by typing npx jest --version in your terminal. Filename typos can make things break!
-
+/
 demos
 https://www.youtube.com/playlist?list=PLVngfM2hsbi-L6G8qlWd8RyRbuTamHt3k
 also - add DEMO.html on challenges link for a code demo
 for example -> https://codefellows.github.io/code-301-guide/curriculum/class-01/challenges/DEMO.html
-
+/
 forEach
 https://codefellows.github.io/code-301-guide/curriculum/class-01/challenges/
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach
